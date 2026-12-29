@@ -1,0 +1,1 @@
+<|message_model|><|content_thinking|>x<|end_message|><|message_model|>book<|content_invoke_tool_json|>{"name":"book","args":{"seats":2,"cls":"eco"}}<|end_message|>

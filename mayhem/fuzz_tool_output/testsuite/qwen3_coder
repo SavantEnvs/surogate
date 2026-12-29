@@ -1,0 +1,10 @@
+<tool_call>
+<function=run_code>
+<parameter=code>
+print(1)
+</parameter>
+<parameter=opts>
+{"flag": true}
+</parameter>
+</function>
+</tool_call>

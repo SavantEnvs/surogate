@@ -1,0 +1,1 @@
+{"model":"m","messages":[{"role":"user","content":"x"}],"tools":[{"type":"function","function":{"name":"g","parameters":{"type":"object","properties":{"o":{"type":"object","properties":{"k":{"type":"boolean"}}}}}}}],"tool_choice":{"type":"function","function":{"name":"g"}}}

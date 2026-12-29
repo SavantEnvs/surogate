@@ -1,0 +1,1 @@
+<|tool_call>call:get_weather{city:<|"|>Paris<|"|>,days:2}<tool_call|>

@@ -1,0 +1,1 @@
+{"model":"m","input":[{"role":"user","content":"hi"},{"type":"function_call","call_id":"c","name":"f","arguments":"{}"},{"type":"function_call_output","call_id":"c","output":"x"}],"instructions":"i","max_output_tokens":32,"tools":[{"type":"function","name":"f","parameters":{"type":"object"}}]}
